@@ -1,0 +1,11 @@
+This directory contains placeholder images for the football portal.
+In a real application, you would add actual product images here:
+
+- milan-jersey.jpg
+- juventus-jersey.jpg  
+- inter-scarf.jpg
+- nike-mercurial.jpg
+- adidas-gloves.jpg
+- serie-a-ball.jpg
+
+For now, the application uses emoji icons as placeholders.
